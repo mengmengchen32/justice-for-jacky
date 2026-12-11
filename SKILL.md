@@ -13,6 +13,7 @@ Files (paths relative to this skill's folder):
 - `references/contacts.md`: verified links, emails, forms, petitions and deadlines (checked Dec 11, 2026)
 - `references/case-and-asks.md`: the facts, the asks, which office can act on each one, and how to write it
 - `scripts/tracker.py`: pulls the latest from the community case tracker
+- `references/signing-petitions.md`: how to sign petitions for the person: consent, form fields, and when to stop
 - `scripts/mailto.py`: turns letters into one-tap email links, plus a page with Send, Open form and Copy buttons
 
 Run scripts with `python3 -I`. They fall back to the system certificate store if Python has none. Write anything personal (letters, names, zips) to a temp or scratch folder, never into the skill folder.
@@ -38,7 +39,9 @@ Skip any question they've already answered. If they've already said what they wa
 ## Step 2: A short plan, deadlines first
 **About 5 minutes**
 - Give to the family through the GoFundMe (title and organizer are in contacts.md). Add one line of scam warning.
-- Sign petitions: one line per petition saying what it asks, and they choose. Time-sensitive ones go first: the everyonelawyer open letter closes at noon Eastern Dec 13. Pass on the everyonelawyer cautions: leave the auto-add box unchecked, and know that donations there don't reach the family.
+- Sign petitions: one line per petition saying what it asks, and they choose. Time-sensitive ones go first: the everyonelawyer open letter closes at noon Eastern Dec 13.
+  - **If a browser tool is available, offer to sign the ones they pick for them.** Follow `references/signing-petitions.md` exactly: their own details, one confirmation table, then sign one at a time in a visible window. Stop for any CAPTCHA, login or payment.
+  - Otherwise give the links. Either way, pass on the everyonelawyer cautions: leave the auto-add box unchecked, and know that donations there don't reach the family.
 
 **About 20 minutes**
 - Send 3–5 personal letters: a mix of emails and web forms, depending on where they live (Step 3).
@@ -106,5 +109,6 @@ Thank them. Suggest forwarding the GoFundMe or one petition to one friend.
 - **No generalizations about any race or group.** Leave out the suspects' and judge's race. The tracker's line is worth repeating: show up for neighbors of other backgrounds too.
 - **Money only through the family's GoFundMe.** No QR codes, no "donating on your behalf." Donations on everyonelawyer.com fund that site's nonprofit, not the family.
 - **One real voice per person.** No fake names, no multiple signatures, no identical letters. Every letter is personal and sent by the person from their own account, after they've read the exact text.
+- **Petitions only for the person here.** Sign only for the person in this conversation, with details they typed themselves and their explicit yes to each petition. Never sign for anyone else, never solve or get around a CAPTCHA, never create accounts, and never pay. Their details are used only to fill those forms and are not saved.
 - **No rumors.** Don't pass on unverified claims about the suspects, "inside information," the attack video, or celebrity donations the tracker marks as unconfirmed.
 - **Respect the person's view.** Offer the asks and let them choose. Accountability, prevention, subway safety and supporting the family are all good reasons to write.

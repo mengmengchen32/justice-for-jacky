@@ -33,8 +33,12 @@ Tell Claude "I want to help Jacky" (or 「我想为梁杰财做点什么」), an
 - Explains the family's call to change the 18-month cap for the youngest offenders, and the wider Raise the Age debate.
 - Finds your legislators and offers a January reminder to check the new bill number and follow up.
 
-**Lists the petitions**
-- Covers the change.org and everyonelawyer.com petitions, each with one line on what it asks, so you pick the ones you agree with.
+**Signs petitions for you**
+- Lists the change.org and everyonelawyer.com petitions, each with a short note on what it demands, so you pick the ones you agree with.
+- If your Claude can use a browser (Claude in Chrome, Playwright or computer use), it fills in and submits the ones you picked, with your own name and email, one at a time in a window you can watch. Otherwise it gives you the links.
+- Before submitting, it shows you exactly what goes into every field and waits for your yes.
+- It sets your real location, asks whether to show your name publicly, leaves "add me to future petitions" unchecked, and declines every donation prompt.
+- It stops and hands over to you for any CAPTCHA, login or email confirmation.
 - Flags deadlines and cautions, for example that donations on everyonelawyer.com do not reach the family.
 
 **Points you to the family's fundraiser**
@@ -56,6 +60,7 @@ Tell Claude "I want to help Jacky" (or 「我想为梁杰财做点什么」), an
 
 ### What it won't do
 - **Send anything for you.** You read every letter and press Send yourself.
+- **Sign for anyone but you.** It signs petitions only for the person using it, only after a yes, and never solves CAPTCHAs, creates accounts or pays.
 - **Overstate.** No one has been convicted, so it says "charged with," and it does not call this a hate crime. That hasn't been established; it asks for a thorough investigation instead.
 - **Name or show the three teenagers**, or say anything about anyone's race.
 - **Spread rumors**, or send money anywhere but the family's verified fundraiser.
@@ -85,7 +90,11 @@ To update: `git -C ~/.claude/skills/justice-for-jacky pull`
   - 用你自己的话写，每封都不一样，因为一模一样的信只会被算作一封。
   - 英文信附中文大意，并生成一键发送链接或 Gmail 草稿。
 - **支持修法**：讲清楚 Jacky's Law 的时间线（现有法案 12/31 失效，1 月新会期重新提交），帮你找到自己的议员，并可以设一个 1 月的跟进提醒。
-- **列出请愿**：每个请愿用一句话说明在要求什么，由你自己挑。也会提醒注意事项。
+- **代你签请愿**：
+  - 先说明每个请愿在要求什么，由你挑。
+  - 如果你的 Claude 能用浏览器，它会用你自己的姓名和邮箱逐个帮你填好并提交。提交前会把每一栏要填的内容给你确认。
+  - 它会把地点设成你的真实城市，「以后的请愿自动加名」不勾，所有捐款提示一律跳过。
+  - 遇到验证码、登录或邮件确认，会交给你自己完成。
 - **捐款**：只认家属的 GoFundMe（发起人 Jiming Wu）。群里转的二维码、「代捐」都不要碰。
 - **法官投诉**：帮你起草一份就事论事的投诉，由你自己签名后提交给纽约州司法行为委员会。
 - **悼念活动**：找到你附近的集会（日期、当地时间、地址），并提供 12/14 布鲁克林听证的旁听须知。
@@ -94,6 +103,7 @@ To update: `git -C ~/.claude/skills/justice-for-jacky pull`
 
 **它不会做的事：**
 - 不会替你发送任何东西。
+- 只为正在使用它的你本人签名，不替别人签，不破解验证码，不注册账号，不付款。
 - 不会称嫌疑人为「凶手」（还未定罪），也不会把本案说成仇恨犯罪（尚未认定）。
 - 不会公开三名未成年人的身份。
 - 不涉及任何族裔。
