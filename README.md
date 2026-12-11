@@ -52,9 +52,6 @@ Tell Claude "I want to help Jacky" (or 「我想为梁杰财做点什么」), an
 - Upcoming vigils near you, with date, local time, address and organizer links.
 - Tips for attending the Dec 14 hearing in Brooklyn.
 
-**Writes a social post**
-- In your voice, for Xiaohongshu, WeChat, Instagram or X, with one action link.
-
 **Wraps up with a to-do list**
 - Everything you chose, with deadlines in your local time.
 
@@ -91,7 +88,6 @@ To update: `git -C ~/.claude/skills/justice-for-jacky pull`
 - **捐款**：只认家属的 GoFundMe（发起人 Jiming Wu）。群里转的二维码、「代捐」都不要碰。
 - **法官投诉**：帮你起草一份就事论事的投诉，由你自己签名后提交给纽约州司法行为委员会。
 - **悼念活动**：找到你附近的集会（日期、当地时间、地址），并提供 12/14 布鲁克林听证的旁听须知。
-- **社媒帖子**：用你的口吻写小红书、微信等平台的帖子。
 - **最后给一份待办清单**。
 
 ## Sources
