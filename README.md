@@ -58,13 +58,6 @@ Tell Claude "I want to help Jacky" (or 「我想为梁杰财做点什么」), an
 **Wraps up with a to-do list**
 - Everything you chose, with deadlines in your local time.
 
-### What it won't do
-- **Send anything for you.** You read every letter and press Send yourself.
-- **Sign for anyone but you.** It signs petitions only for the person using it, only after a yes, and never solves CAPTCHAs, creates accounts or pays.
-- **Overstate.** No one has been convicted, so it says "charged with," and it does not call this a hate crime. That hasn't been established; it asks for a thorough investigation instead.
-- **Name or show the three teenagers**, or say anything about anyone's race.
-- **Spread rumors**, or send money anywhere but the family's verified fundraiser.
-
 ## Install (Claude Code)
 
 ```
@@ -100,14 +93,6 @@ To update: `git -C ~/.claude/skills/justice-for-jacky pull`
 - **悼念活动**：找到你附近的集会（日期、当地时间、地址），并提供 12/14 布鲁克林听证的旁听须知。
 - **社媒帖子**：用你的口吻写小红书、微信等平台的帖子。
 - **最后给一份待办清单**。
-
-**它不会做的事：**
-- 不会替你发送任何东西。
-- 只为正在使用它的你本人签名，不替别人签，不破解验证码，不注册账号，不付款。
-- 不会称嫌疑人为「凶手」（还未定罪），也不会把本案说成仇恨犯罪（尚未认定）。
-- 不会公开三名未成年人的身份。
-- 不涉及任何族裔。
-- 不转发传言。
 
 ## Sources
 
