@@ -32,10 +32,6 @@ Tell Claude "I want to help Jacky" (or 「我想为梁杰财做点什么」), an
 - It stops and hands over to you for any CAPTCHA, login or email confirmation.
 - Flags deadlines and cautions, for example that donations on everyonelawyer.com do not reach the family.
 
-**Points you to the family's fundraiser**
-- Only the verified GoFundMe, organized by Jacky's cousin Jiming (Jimmy) Wu.
-- Warns against QR codes and anyone offering to "donate on your behalf."
-
 **Drafts a judicial-conduct complaint**
 - A factual complaint about Judge Craig Walker's Dec 2 remarks, for you to sign and file yourself with the NYS Commission on Judicial Conduct.
 
@@ -74,7 +70,6 @@ To update: `git -C ~/.claude/skills/justice-for-jacky pull`
   - 如果你的 Claude 能用浏览器，它会用你自己的姓名和邮箱逐个帮你填好并提交。提交前会把每一栏要填的内容给你确认。
   - 它会把地点设成你的真实城市，「以后的请愿自动加名」不勾，所有捐款提示一律跳过。
   - 遇到验证码、登录或邮件确认，会交给你自己完成。
-- **捐款**：只认家属的 GoFundMe（发起人 Jiming Wu）。群里转的二维码、「代捐」都不要碰。
 - **法官投诉**：帮你起草一份就事论事的投诉，由你自己签名后提交给纽约州司法行为委员会。
 - **悼念活动**：找到你附近的集会（日期、当地时间、地址），并提供 12/14 布鲁克林听证的旁听须知。
 - **最后给一份待办清单**。
