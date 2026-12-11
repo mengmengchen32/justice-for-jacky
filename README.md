@@ -6,15 +6,6 @@ Tell Claude "I want to help Jacky" (or 「我想为梁杰财做点什么」), an
 
 ## What it does
 
-**Checks the latest first**
-- Pulls today's updates from the community case tracker: court dates, charges, hate-crime status and the fundraiser total.
-- Drops deadlines that have passed and gives every time in your own time zone.
-
-**Makes you a short plan**
-- Asks two things: where you live, and how much time you have (about 5 minutes, about 20, or more).
-- Lists what you can get done, earliest deadlines first.
-- Skips anything you've already told it.
-
 **Writes your letters to officials**
 - Matches each office to the ask it can act on:
   - the **Governor** for state law and subway (MTA) safety;
@@ -73,8 +64,6 @@ To update: `git -C ~/.claude/skills/justice-for-jacky pull`
 这是一个 Claude 技能，帮助大家为梁杰财发声。装好后跟 Claude 说「我想为梁杰财做点什么」就可以开始。
 
 **它能做的事：**
-- **先查最新进展**：开庭日期、指控、是否认定为仇恨犯罪、募捐进度。时间都换算成你所在的时区。
-- **给你一个简短计划**：问你住在哪里、有多少时间，按截止时间排好要做的事。
 - **帮你写信给官员**：
   - 按你住的地方选收信人，每个办公室只提它能办到的诉求。州长管州法律和地铁安全；纽约居民先写自己选区的州议员；还有 Jacky's Law 提案人、市议会议长、市长、布鲁克林检察官、联邦检察官民权组。
   - 用你自己的话写，每封都不一样，因为一模一样的信只会被算作一封。
